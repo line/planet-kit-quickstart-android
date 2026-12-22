@@ -260,7 +260,7 @@ override fun onDisconnected(conference: PlanetKitConference, param: PlanetKitDis
 
 ## Issues and inquiries
 
-Please file any issues or inquiries you have to our representative or [dl\_planet\_help@linecorp.com](mailto:dl_planet_help@linecorp.com). Your opinions are always welcome.
+Please file any issues or inquiries you have to our representative or [ml-planet-contact@linecorp.com](mailto:ml-planet-contact@linecorp.com). Your opinions are always welcome.
 
 ## FAQ
 
