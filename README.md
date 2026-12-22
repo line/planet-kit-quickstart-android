@@ -14,4 +14,4 @@ This repository provides quick start example projects for Android using PlanetKi
 
 ## Contact
 
-- For inquiries, please contact [dl_planet_help@linecorp.com](mailto:dl_planet_help@linecorp.com)
+- For inquiries, please contact [ml-planet-contact@linecorp.com](mailto:ml-planet-contact@linecorp.com)
